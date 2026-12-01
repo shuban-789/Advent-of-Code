@@ -8,7 +8,7 @@ Stars:
 
 | Day | Status          |
 |-----|-----------------|
-| 1   | Not Attempted   |
+| 1   | Solved          |
 | 2   | Not Attempted   |
 | 3   | Not Attempted   |
 | 4   | Not Attempted   |
