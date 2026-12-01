@@ -4,7 +4,7 @@ finals sadge :/
 
 ## Current Stats
 
-Stars: 
+Stars: ⭐⭐
 
 | Day | Status          |
 |-----|-----------------|
