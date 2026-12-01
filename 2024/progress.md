@@ -8,10 +8,10 @@ Stars: ⭐⭐⭐⭐⭐⭐⭐⭐
 
 | Day | Status          |
 |-----|-----------------|
-| 1   | Solved ✅       |
-| 2   | Solved ✅       |
-| 3   | Solved ✅       |
-| 4   | Solved ✅       |
+| 1   | Solved          |
+| 2   | Solved          |
+| 3   | Solved          |
+| 4   | Solved          |
 | 5   | Not Attempted   |
 | 6   | Not Attempted   |
 | 7   | Not Attempted   |
