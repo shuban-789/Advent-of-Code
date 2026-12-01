@@ -1,3 +1,3 @@
 # Advent of Code
 
-This repo is where I store my advent of code solutions. Probably the only sort of competitive programming I do every year comes from AoC. Maybe leetcode. Happy holidays! (if it is that time of the year)
+2026: idk why I had a go phase. I don't think I remember the last time I wrote Go code. I am determined to complete AoC this year
