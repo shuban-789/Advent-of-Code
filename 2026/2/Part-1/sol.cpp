@@ -33,20 +33,10 @@ void solve() {
         {'b', 5},
         {'v', 6},
     };
-    char prev = '\0';
-    bool jmp = true;
+    char prev = 'r';
     int sum = 0;
     while (true) {
         in(x);
-        if (jmp) {
-            if (waypoints.at(x) - waypoints.at('r') > 0) {
-                sum += (waypoints.at(x) - waypoints.at('r'));
-            } else {
-                sum += 6 + (waypoints.at(x) - waypoints.at('r'));
-                
-            }
-            jmp = false;
-        }
         if (!(waypoints.contains(x))) {
             break;
         }
