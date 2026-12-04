@@ -54,6 +54,9 @@ void solve() {
             pair<int, int> comp = treesiter.at(j);
             int dx = abs(cand.first - comp.first);
             int dy = abs(cand.second - comp.second);
+            int dxp = comp.first - cand.first;
+            int dyp = comp.second - cand.second;
+            bool found = false;
             if (dx > 0 && dx == dy) {
                 pair<int, int> bleft = {cand.first, comp.second};
                 pair<int, int> tright = {comp.first, cand.second};
@@ -65,11 +68,30 @@ void solve() {
                 ) {
                     total++;
                     squares.insert(square);
+                    found = true;
                 } else {
-                    println("Skipped: ", "(", cand.first, ", ", cand.second, ") & (", comp.first, ", ", comp.second, ")");
+                    println("Skipped Straight: ", "(", cand.first, ", ", cand.second, ") & (", comp.first, ", ", comp.second, ")");
                 }
-            } else {
-                println("Skipped: ", "(", cand.first, ", ", cand.second, ") & (", comp.first, ", ", comp.second, ")");
+            } else if ((dx > 0 || dy > 0) && !found && ((dxp ^ dyp) & 1) == 0) {
+                pair<int, int> somep1 = {
+                    (cand.first + comp.first - dyp) / 2,
+                    (cand.second + comp.second + dxp) / 2
+                };
+                pair<int, int> somep2 = {
+                    (cand.first + comp.first + dyp) / 2,
+                    (cand.second + comp.second - dxp) / 2
+                };
+                set<pair<int, int>> square = {cand, comp, somep1, somep2};
+                if (
+                    trees.contains(somep1) &&
+                    trees.contains(somep2) && 
+                    (!(squares.contains(square)))
+                ) {
+                    total++;
+                    squares.insert(square);
+                } else {
+                    println("Skipped Rotated: ", "(", cand.first, ", ", cand.second, ") & (", comp.first, ", ", comp.second, ")");
+                }
             }
         }
     }
